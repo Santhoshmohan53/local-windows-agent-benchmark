@@ -1,0 +1,4 @@
+timeout=30
+retries=3
+mode=safe
+log=info

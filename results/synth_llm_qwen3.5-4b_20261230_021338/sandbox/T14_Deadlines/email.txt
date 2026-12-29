@@ -1,0 +1,4 @@
+Deadlines:
+- Security Audit: 2027-01-05 09:00
+- Release Freeze: 2027-01-12 17:00
+- Postmortem Review: 2027-01-19 14:30

@@ -1,0 +1,3 @@
+Source Title: Local Agent Spec
+
+<p><b>Deterministic</b> verification prevents <i>silent failures</i> in desktop agents.
