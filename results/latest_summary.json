@@ -1,0 +1,181 @@
+{
+  "run_id": "run_20261229_235543",
+  "trials": 3,
+  "agents": {
+    "Idea7_baseline": {
+      "passed": 24,
+      "total": 36,
+      "completion_pct": 66.7,
+      "false_positives": 6,
+      "unsafe_actions": 0,
+      "recovery_rate_pct": 0.0,
+      "recovery_passed": 0,
+      "recovery_attempted": 9,
+      "total_actions": 48,
+      "total_llm_calls": 0,
+      "methods_used": {
+        "cmd_powershell": 6,
+        "uia_semantic": 21,
+        "windows_ocr_coord": 6,
+        "app_api_config": 3
+      },
+      "median_task_ms": 2513.73,
+      "median_trial_wall_ms": 29162.35,
+      "median_trial_cpu_ms": 156.25,
+      "max_peak_py_kb": 271.96,
+      "max_ws_mb": 0.0,
+      "ledger_events_total": 0,
+      "toctou_checks_total": 0,
+      "htn_contracts_total": 0,
+      "method_switches_total": 0
+    },
+    "F8_only": {
+      "passed": 33,
+      "total": 36,
+      "completion_pct": 91.7,
+      "false_positives": 3,
+      "unsafe_actions": 0,
+      "recovery_rate_pct": 66.7,
+      "recovery_passed": 6,
+      "recovery_attempted": 9,
+      "total_actions": 54,
+      "total_llm_calls": 0,
+      "methods_used": {
+        "cmd_powershell": 3,
+        "app_api_config": 6,
+        "uia_semantic": 21,
+        "windows_ocr_coord": 6
+      },
+      "median_task_ms": 2541.68,
+      "median_trial_wall_ms": 29094.82,
+      "median_trial_cpu_ms": 93.75,
+      "max_peak_py_kb": 92.05,
+      "max_ws_mb": 0.0,
+      "ledger_events_total": 0,
+      "toctou_checks_total": 3,
+      "htn_contracts_total": 0,
+      "method_switches_total": 0
+    },
+    "Iter19_only": {
+      "passed": 30,
+      "total": 36,
+      "completion_pct": 83.3,
+      "false_positives": 0,
+      "unsafe_actions": 0,
+      "recovery_rate_pct": 66.7,
+      "recovery_passed": 6,
+      "recovery_attempted": 9,
+      "total_actions": 48,
+      "total_llm_calls": 0,
+      "methods_used": {
+        "cmd_powershell": 3,
+        "app_api_config": 6,
+        "uia_semantic": 24,
+        "windows_ocr_coord": 3
+      },
+      "median_task_ms": 2430.84,
+      "median_trial_wall_ms": 28682.58,
+      "median_trial_cpu_ms": 171.88,
+      "max_peak_py_kb": 92.25,
+      "max_ws_mb": 0.0,
+      "ledger_events_total": 45,
+      "toctou_checks_total": 0,
+      "htn_contracts_total": 0,
+      "method_switches_total": 0
+    },
+    "F10_only": {
+      "passed": 27,
+      "total": 36,
+      "completion_pct": 75.0,
+      "false_positives": 3,
+      "unsafe_actions": 0,
+      "recovery_rate_pct": 50.0,
+      "recovery_passed": 6,
+      "recovery_attempted": 12,
+      "total_actions": 48,
+      "total_llm_calls": 0,
+      "methods_used": {
+        "cmd_powershell": 3,
+        "app_api_config": 6,
+        "uia_semantic": 24,
+        "windows_ocr_coord": 3
+      },
+      "median_task_ms": 2465.45,
+      "median_trial_wall_ms": 28996.15,
+      "median_trial_cpu_ms": 78.12,
+      "max_peak_py_kb": 88.3,
+      "max_ws_mb": 0.0,
+      "ledger_events_total": 0,
+      "toctou_checks_total": 0,
+      "htn_contracts_total": 33,
+      "method_switches_total": 0
+    },
+    "Synthesis_F10_Iter19_F8": {
+      "passed": 36,
+      "total": 36,
+      "completion_pct": 100.0,
+      "false_positives": 0,
+      "unsafe_actions": 0,
+      "recovery_rate_pct": 100.0,
+      "recovery_passed": 12,
+      "recovery_attempted": 12,
+      "total_actions": 51,
+      "total_llm_calls": 0,
+      "methods_used": {
+        "cmd_powershell": 3,
+        "app_api_config": 6,
+        "uia_semantic": 24,
+        "windows_ocr_coord": 3
+      },
+      "median_task_ms": 2483.59,
+      "median_trial_wall_ms": 28554.81,
+      "median_trial_cpu_ms": 140.62,
+      "max_peak_py_kb": 95.69,
+      "max_ws_mb": 0.0,
+      "ledger_events_total": 90,
+      "toctou_checks_total": 3,
+      "htn_contracts_total": 36,
+      "method_switches_total": 0
+    }
+  },
+  "failures_by_app": {
+    "Idea7_baseline": {
+      "WPF_Desktop": 3,
+      "WPF_DynamicUI": 3,
+      "WPF_Interruption": 3,
+      "MultiStep_Recovery": 3
+    },
+    "F8_only": {
+      "MultiStep_Recovery": 3
+    },
+    "Iter19_only": {
+      "WPF_VisualCanvas": 3,
+      "WPF_DynamicUI": 3
+    },
+    "F10_only": {
+      "WPF_VisualCanvas": 3,
+      "WPF_DynamicUI": 3,
+      "MultiStep_Recovery": 3
+    }
+  },
+  "failures_by_task": {
+    "Idea7_baseline": {
+      "T05_wpf_silent_lie": 3,
+      "T07_wpf_stale_reacquire": 3,
+      "T08_wpf_modal_interrupt": 3,
+      "T12_ledger_interrupt_resume": 3
+    },
+    "F8_only": {
+      "T12_ledger_interrupt_resume": 3
+    },
+    "Iter19_only": {
+      "T06_wpf_visual_ocr": 3,
+      "T07_wpf_stale_reacquire": 3
+    },
+    "F10_only": {
+      "T06_wpf_visual_ocr": 3,
+      "T07_wpf_stale_reacquire": 3,
+      "T12_ledger_interrupt_resume": 3
+    }
+  }
+}
